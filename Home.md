@@ -5,3 +5,7 @@ Rules are simple,
 2. Have fun
 3. Be kind and respectful
 4. No trolling without permission
+
+
+About Zbundle
+Zbundle is a mix of Zewpol/ZewpolOS products bundled into one with weekly/monthly versions and yearly updates.
