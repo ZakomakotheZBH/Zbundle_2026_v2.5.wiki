@@ -1,6 +1,6 @@
 The apps in Zbundle 2026 are known as Quick start apps. There is tools, games and more!
 
-*** last updated: Saturday august 22, 2026. Version: 1.1 ***
+***last updated: Saturday august 22, 2026. Version: 1.1***
 
 # Tools and utilities
 Here are the tools and utilities in Zbundle 2026:
