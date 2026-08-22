@@ -7,5 +7,6 @@ Rules are simple,
 4. No trolling without permission
 
 
-About Zbundle
+# About Zbundle
+
 Zbundle is a mix of Zewpol/ZewpolOS products bundled into one with weekly/monthly versions and yearly updates.
