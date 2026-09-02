@@ -1,0 +1,1 @@
+Zbundle is scheduled to update every Friday - Sunday for a non confusing update schedule. This might change during events or summer
